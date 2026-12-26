@@ -142,6 +142,8 @@ section { padding: 72px 0; }
 .menu { display: flex; gap: 32px; }
 .menu a { color: var(--cinza-texto); font-weight: 500; transition: color 0.15s ease; }
 .menu a:hover { color: var(--lime); }
+/* Item da página/seção atual ("Início" na index, igual ao modelo) */
+.menu a.ativo { color: var(--lime); font-weight: 700; }
 
 /* Botão hambúrguer — só aparece no celular (ver @media no final) */
 .menu-botao {
@@ -155,24 +157,122 @@ section { padding: 72px 0; }
   cursor: pointer;
 }
 
-/* ---------- 5. HERO (primeira dobra da index) ---------- */
-.hero { padding: 96px 0 80px; }
-.hero h1 {
+/* ---------- 5. HERO (primeira dobra da index) ----------
+   Igual ao modelo aprovado: fundo preto com marca d'água
+   do <AV>, pílula de agenda, título gigante ANDRADE/VIXTOR.
+   O card de números vem logo abaixo (seção 16). */
+.hero {
+  position: relative;      /* ancora a marca d'água */
+  overflow: hidden;        /* corta a marca d'água na direita */
+  padding: 72px 0 80px;
+}
+/* Conteúdo do hero fica ACIMA da marca d'água */
+.hero .container { position: relative; z-index: 1; }
+
+/* Marca d'água: "<AV>" gigante só em contorno, verde bem
+   escuro, atrás do título e cortado na borda direita.
+   -webkit-text-stroke desenha o contorno; a cor do texto
+   fica transparente. Em navegador sem suporte, o texto
+   some (transparente) e o hero continua limpo. */
+.hero-marca-dagua {
+  position: absolute;
+  top: 24px;
+  right: -0.55em;          /* empurra pra fora: corta o ">" */
+  z-index: 0;
   font-family: var(--fonte-titulo);
-  font-size: clamp(2.4rem, 7vw, 4.2rem); /* cresce com a tela */
+  font-size: clamp(11rem, 42vw, 26rem);
   font-weight: 800;
-  line-height: 1.08;
-  letter-spacing: -0.02em;
-  max-width: 820px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(198, 255, 0, 0.14);
+  pointer-events: none;    /* nunca bloqueia clique/seleção */
+  user-select: none;
 }
-.hero h1 .destaque { color: var(--lime); }
-.hero p {
+
+/* Pílula "Agenda aberta para novos projetos" */
+.hero-agenda {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--borda);
+  background: rgba(17, 17, 17, 0.72);
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-weight: 600;
+  font-size: 1.02rem;
+  margin-bottom: 44px;
+}
+/* Ponto verde pulsante da pílula (anel que expande e some) */
+.hero-agenda-ponto {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--lime);
+  flex-shrink: 0;
+}
+.hero-agenda-ponto::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px solid rgba(198, 255, 0, 0.55);
+  animation: hero-pulso 1.8s ease-out infinite;
+}
+@keyframes hero-pulso {
+  0%   { transform: scale(0.55); opacity: 1; }
+  100% { transform: scale(1.25); opacity: 0; }
+}
+/* Quem prefere menos movimento no aparelho: sem pulso */
+@media (prefers-reduced-motion: reduce) {
+  .hero-agenda-ponto::after { animation: none; }
+}
+
+/* Título gigante: ANDRADE fino / VIXTOR forte + ponto lime */
+.hero-titulo {
+  font-family: var(--fonte-titulo);
+  line-height: 1.04;
+  letter-spacing: 0.01em;
+  margin-bottom: 28px;
+}
+.hero-titulo-andrade {
+  display: block;
+  font-weight: 300;                       /* fino */
+  font-size: clamp(2.9rem, 13vw, 6.5rem);
+  letter-spacing: 0.06em;
+}
+.hero-titulo-vixtor {
+  display: block;
+  font-weight: 900;                       /* forte */
+  font-size: clamp(2.9rem, 13vw, 6.5rem);
+}
+.hero-titulo-ponto { color: var(--lime); } /* ponto final verde */
+
+/* Tagline espaçada (pontinhos separadores em lime) */
+.hero-tagline {
   color: var(--cinza-texto);
-  font-size: 1.15rem;
-  max-width: 620px;
-  margin: 24px 0 36px;
+  font-size: clamp(0.85rem, 3.4vw, 1.05rem);
+  font-weight: 500;
+  letter-spacing: 0.42em;
+  line-height: 1.9;
+  margin-bottom: 36px;
 }
-.hero-botoes { display: flex; gap: 16px; flex-wrap: wrap; }
+.hero-tagline-ponto { color: var(--lime); }
+
+/* Texto de apresentação (negritos em branco) */
+.hero-texto {
+  color: var(--cinza-texto);
+  font-size: clamp(1.12rem, 4.4vw, 1.35rem);
+  line-height: 1.65;
+  max-width: 760px;
+  margin-bottom: 44px;
+}
+.hero-texto strong { color: var(--branco); }
+
+/* Botões do hero: maiores, empilham no celular igual ao print */
+.hero-botoes { display: flex; gap: 18px; flex-wrap: wrap; }
+.hero-btn { padding: 20px 40px; font-size: 1.12rem; }
 
 /* Linha de "provas rápidas" abaixo dos botões do hero */
 .hero-numeros {

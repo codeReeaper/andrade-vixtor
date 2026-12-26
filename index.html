@@ -61,11 +61,13 @@
       <!-- Botão hambúrguer (só aparece no celular, via CSS) -->
       <button class="menu-botao" id="menu-botao" aria-label="Abrir menu">☰</button>
 
+      <!-- Menu igual ao modelo aprovado: 4 itens.
+           "Início" volta pro topo (hero), os outros rolam
+           até a seção correspondente nesta mesma página. -->
       <nav class="menu" id="menu">
-        <a href="#sobre">Sobre</a>
-        <a href="#servicos">Serviços</a>
+        <a href="#inicio" class="ativo">Início</a>
         <a href="#projetos">Projetos</a>
-        <a href="#planos">Planos</a>
+        <a href="#servicos">Serviços</a>
         <a href="#contato">Contato</a>
       </nav>
     </div>
@@ -73,22 +75,41 @@
 
   <main>
     <!-- ================= 2. HERO =================
-         Primeira coisa que o cliente lê. Direto ao ponto:
-         o que você faz + para quem + botão de contato. -->
-    <section class="hero">
+         Igual ao modelo aprovado: marca d'água grande do
+         símbolo <AV> em contorno atrás, pílula de agenda,
+         título gigante ANDRADE / VIXTOR. e botões.
+         O id="inicio" é o destino do item "Início" do menu. -->
+    <section class="hero" id="inicio">
+      <!-- Marca d'água: símbolo <AV> gigante em contorno fino
+           verde bem escuro, cortado na direita. É só decoração
+           (aria-hidden), o CSS posiciona e corta. -->
+      <div class="hero-marca-dagua" aria-hidden="true">&lt;AV&gt;</div>
+
       <div class="container">
-        <span class="etiqueta">Websites • Digital Products • Automation</span>
-        <h1>Seu negócio com um site que <span class="destaque">trabalha por você</span>.</h1>
-        <p>
-          Sou o Victor Andrade, programador. Crio sites, sistemas de
-          agendamento e pedidos, produtos digitais e automações para
-          pequenos negócios que querem vender e atender melhor —
-          sem depender só do Instagram e do WhatsApp manual.
+        <!-- Pílula de disponibilidade (ponto verde pulsante) -->
+        <span class="hero-agenda"><span class="hero-agenda-ponto"></span>Agenda aberta para novos projetos</span>
+
+        <!-- Título gigante: ANDRADE fino, VIXTOR forte com
+             ponto final verde lime -->
+        <h1 class="hero-titulo">
+          <span class="hero-titulo-andrade">ANDRADE</span>
+          <span class="hero-titulo-vixtor">VIXTOR<span class="hero-titulo-ponto">.</span></span>
+        </h1>
+
+        <!-- Tagline espaçada da marca -->
+        <p class="hero-tagline">WEBSITES <span class="hero-tagline-ponto">•</span> DIGITAL PRODUCTS <span class="hero-tagline-ponto">•</span> AUTOMATION</p>
+
+        <p class="hero-texto">
+          Eu sou o <strong>Victor Andrade</strong>, programador em
+          Duque de Caxias. Crio <strong>sites e sistemas</strong>
+          para negócios locais venderem, agendarem e receberem
+          pedidos pelo próprio nome — sem depender de aplicativo
+          e sem pagar taxa em cima de cada cliente.
         </p>
+
         <div class="hero-botoes">
-            <!-- WhatsApp oficial da Andrade Vixtor -->
-          <a class="btn" href="https://wa.me/5521982008221?text=Oi%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20site." target="_blank" rel="noopener">Pedir meu site</a>
-          <a class="btn-secundario" href="#projetos">Ver projetos</a>
+          <a class="btn hero-btn" href="#projetos">Ver projetos &nbsp;→</a>
+          <a class="btn-secundario hero-btn" href="#servicos">Serviços e preços</a>
         </div>
 
         <!-- Seção de números (card escuro dividido, igual ao modelo).
