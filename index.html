@@ -91,11 +91,21 @@
           <a class="btn-secundario" href="#projetos">Ver projetos</a>
         </div>
 
-        <!-- Números rápidos de prova (ajuste conforme for fechando clientes) -->
-        <div class="hero-numeros">
-          <div><strong>5</strong><span>projetos no portfólio</span></div>
-          <div><strong>2</strong><span>no ar, funcionando</span></div>
-          <div><strong>100%</strong><span>responsivo, feito pro celular</span></div>
+        <!-- Seção de números (card escuro dividido, igual ao modelo).
+             PARA EDITAR: troque os números/textos aqui embaixo. -->
+        <div class="numeros-card revelar">
+          <div class="numeros-item">
+            <strong>5</strong>
+            <span>projetos construídos e navegáveis</span>
+          </div>
+          <div class="numeros-item">
+            <strong>2 <span class="verde">no ar</span></strong>
+            <span>site de cliente e produto próprio publicados</span>
+          </div>
+          <div class="numeros-item">
+            <strong>3 <span class="verde">sistemas</span></strong>
+            <span>agendamento e pedidos prontos para adaptar</span>
+          </div>
         </div>
       </div>
     </section>
@@ -123,19 +133,41 @@
             enrolação. Você fala o que precisa, eu mostro funcionando.
           </p>
         </div>
+        <!-- Chips de serviços + card de apresentação (igual ao modelo) -->
         <div class="revelar">
-          <span class="etiqueta">Ferramentas</span>
-          <ul class="habilidades">
-            <li>HTML • CSS • JavaScript</li>
-            <li>Sites responsivos</li>
-            <li>Agendamento online</li>
-            <li>Pedidos online</li>
-            <li>Painel administrativo</li>
-            <li>Automação</li>
-            <li>Planilhas e dashboards</li>
-            <li>Logo e identidade visual</li>
-            <li>GitHub + Netlify</li>
+          <ul class="chips">
+            <li><span class="chip-icone">&lt;/&gt;</span>Sites sob medida</li>
+            <li><span class="chip-icone">◷</span>Agendamento online</li>
+            <li><span class="chip-icone">▦</span>Cardápio com pedidos</li>
+            <li><span class="chip-icone">◆</span>Produtos digitais</li>
+            <li><span class="chip-icone">⚙</span>Automação de rotinas</li>
+            <li><span class="chip-icone">✎</span>Identidade visual</li>
           </ul>
+
+          <!-- Card do Victor: símbolo da logo + ficha rápida -->
+          <div class="victor-card" style="margin-top:28px">
+            <svg class="logo-simbolo" viewBox="0 0 240 240" role="img" aria-label="Símbolo Andrade Vixtor">
+          <!-- Logo oficial (mesmo desenho de assets/img/logo-simbolo.svg) -->
+          <defs><linearGradient id="borda-victor-card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6FF00"/><stop offset="0.55" stop-color="#C6FF00"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+          <rect x="7" y="7" width="226" height="226" rx="54" fill="#050505" stroke="url(#borda-victor-card)" stroke-width="7"/>
+          <polygon fill="#FFFFFF" points="80,84 44,120 80,156 80,136 62,120 80,104"/>
+          <polygon fill="#FFFFFF" points="86,56 114,56 146,174 130,188"/>
+          <polygon fill="#C6FF00" points="122,86 142,86 132,120"/>
+          <polygon fill="#C6FF00" points="158,56 188,56 148,164 134,150"/>
+          <polygon fill="#050505" points="128,150 142,140 134,188 122,188"/>
+          <polygon fill="#C6FF00" points="140,158 150,168 136,190 128,182"/>
+          <polygon fill="#C6FF00" points="172,94 206,126 172,158 172,138 188,126 172,114"/>
+          <polygon fill="#C6FF00" points="102,202 146,202 140,210 96,210"/>
+        </svg>
+            <h3>Victor Andrade</h3>
+            <p class="marca">Andrade Vixtor</p>
+            <dl class="victor-ficha">
+              <div><dt>Base</dt><dd>Duque de Caxias — RJ</dd></div>
+              <div><dt>Atende</dt><dd>todo o Brasil, 100% online</dd></div>
+              <div><dt>Foco</dt><dd>negócios locais e profissionais liberais</dd></div>
+              <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">@andradevixtor_</a></dd></div>
+            </dl>
+          </div>
         </div>
       </div>
     </section>
@@ -201,48 +233,83 @@
         <div class="projetos-grid">
           <!-- Projeto 1: site no ar -->
           <a class="projeto-card revelar" href="projetos/adriana-andrade-sampaio.html">
-            <span class="projeto-selo">No ar</span>
-            <h3>Adriana Andrade Sampaio</h3>
-            <p>Site institucional de uma psicanalista em Duque de Caxias: apresentação, especialidades e agendamento pelo WhatsApp.</p>
-            <ul class="projeto-tags"><li>Site institucional</li><li>WhatsApp</li><li>Responsivo</li></ul>
-            <span class="projeto-link">Ver o projeto →</span>
+            <!-- Capa do projeto: assets/img/projetos/adriana.jpg
+                 (para trocar por foto real, substitua o arquivo) -->
+            <div class="projeto-capa">
+              <img src="assets/img/projetos/adriana.jpg" alt="Capa do projeto Adriana Andrade Sampaio" loading="lazy">
+              <span class="projeto-selo">NO AR</span>
+            </div>
+            <div class="projeto-corpo">
+              <span class="projeto-etiqueta">// site institucional</span>
+              <h3>Adriana Andrade Sampaio</h3>
+              <p>Site institucional de uma psicanalista em Duque de Caxias, com identidade visual desenhada sob medida e agendamento direto pelo WhatsApp.</p>
+              <span class="projeto-link">Ver o projeto &nbsp;→</span>
+            </div>
           </a>
 
           <!-- Projeto 2: produto digital -->
           <a class="projeto-card revelar" href="projetos/nossa-historia.html">
-            <span class="projeto-selo">Demo no ar</span>
-            <h3>Nossa História</h3>
-            <p>Produto digital de experiências românticas: carta digital personalizada com envelope, música, fotos e linha do tempo do casal.</p>
-            <ul class="projeto-tags"><li>Produto digital</li><li>Experiência interativa</li></ul>
-            <span class="projeto-link">Ver o projeto →</span>
+            <!-- Capa do projeto: assets/img/projetos/nossa-historia.jpg
+                 (para trocar por foto real, substitua o arquivo) -->
+            <div class="projeto-capa">
+              <img src="assets/img/projetos/nossa-historia.jpg" alt="Capa do projeto Nossa História" loading="lazy">
+              <span class="projeto-selo">DEMO NO AR</span>
+            </div>
+            <div class="projeto-corpo">
+              <span class="projeto-etiqueta">// produto digital</span>
+              <h3>Nossa História</h3>
+              <p>Produto digital de experiências românticas: carta digital personalizada com envelope, música, fotos e linha do tempo do casal.</p>
+              <span class="projeto-link">Ver o projeto &nbsp;→</span>
+            </div>
           </a>
 
           <!-- Projeto 3: demo de barbearia -->
           <a class="projeto-card revelar" href="projetos/your-best-barber.html">
-            <span class="projeto-selo demo">Demo fictícia</span>
-            <h3>Your Best Barber</h3>
-            <p>Agendamento online pra barbearia: cliente marca, remarca e cancela sozinho; dono acompanha agenda e faturamento no painel.</p>
-            <ul class="projeto-tags"><li>Agendamento</li><li>Painel do dono</li></ul>
-            <span class="projeto-link">Ver o projeto →</span>
+            <!-- Capa do projeto: assets/img/projetos/your-best-barber.jpg
+                 (para trocar por foto real, substitua o arquivo) -->
+            <div class="projeto-capa">
+              <img src="assets/img/projetos/your-best-barber.jpg" alt="Capa do projeto Your Best Barber" loading="lazy">
+              <span class="projeto-selo demo">DEMO FICTÍCIA</span>
+            </div>
+            <div class="projeto-corpo">
+              <span class="projeto-etiqueta">// sistema de agendamento</span>
+              <h3>Your Best Barber</h3>
+              <p>Agendamento online pra barbearia: cliente marca, remarca e cancela sozinho; dono acompanha agenda e faturamento no painel.</p>
+              <span class="projeto-link">Ver o projeto &nbsp;→</span>
+            </div>
           </a>
 
           <!-- Projeto 4: demo de lanchonete -->
           <a class="projeto-card revelar" href="projetos/brasa-e-pao.html">
-            <span class="projeto-selo demo">Demo fictícia</span>
-            <h3>Brasa &amp; Pão</h3>
-            <p>Lanchonete com cardápio online e pedidos organizados: o cliente monta o pedido e ele chega pronto pra cozinha.</p>
-            <ul class="projeto-tags"><li>Pedidos online</li><li>Cardápio digital</li></ul>
-            <span class="projeto-link">Ver o projeto →</span>
+            <!-- Capa do projeto: assets/img/projetos/brasa-e-pao.jpg
+                 (para trocar por foto real, substitua o arquivo) -->
+            <div class="projeto-capa">
+              <img src="assets/img/projetos/brasa-e-pao.jpg" alt="Capa do projeto Brasa &amp; Pão" loading="lazy">
+              <span class="projeto-selo demo">DEMO FICTÍCIA</span>
+            </div>
+            <div class="projeto-corpo">
+              <span class="projeto-etiqueta">// pedidos online</span>
+              <h3>Brasa &amp; Pão</h3>
+              <p>Lanchonete com cardápio online e pedidos organizados: o cliente monta o pedido e ele chega pronto pra cozinha.</p>
+              <span class="projeto-link">Ver o projeto &nbsp;→</span>
+            </div>
           </a>
 
           <!-- Projeto 5: demo de estúdio fitness/bronze
                (nome fictício genérico — demonstração) -->
           <a class="projeto-card revelar" href="projetos/studio-fit-bronze.html">
-            <span class="projeto-selo demo">Demo fictícia</span>
-            <h3>Studio Fit &amp; Bronze</h3>
-            <p>Captação e agendamento pra academia/estúdio de bronze: planos, horários e matrícula começando direto pelo site.</p>
-            <ul class="projeto-tags"><li>Captação</li><li>Agendamento</li></ul>
-            <span class="projeto-link">Ver o projeto →</span>
+            <!-- Capa do projeto: assets/img/projetos/studio-fit-bronze.jpg
+                 (para trocar por foto real, substitua o arquivo) -->
+            <div class="projeto-capa">
+              <img src="assets/img/projetos/studio-fit-bronze.jpg" alt="Capa do projeto Studio Fit &amp; Bronze" loading="lazy">
+              <span class="projeto-selo demo">DEMO FICTÍCIA</span>
+            </div>
+            <div class="projeto-corpo">
+              <span class="projeto-etiqueta">// captação e agendamento</span>
+              <h3>Studio Fit &amp; Bronze</h3>
+              <p>Captação e agendamento pra academia/estúdio de bronze: planos, horários e matrícula começando direto pelo site.</p>
+              <span class="projeto-link">Ver o projeto &nbsp;→</span>
+            </div>
           </a>
         </div>
       </div>

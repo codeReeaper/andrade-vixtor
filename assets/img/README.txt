@@ -28,3 +28,11 @@ QUANDO O VICTOR VETORIZAR A LOGO NO COREL:
    <svg class="logo-simbolo">...</svg> de cada página por:
    <img class="logo-simbolo" src="assets/img/logo-simbolo.svg" alt="Andrade Vixtor">
    (em projetos/: ../assets/img/logo-simbolo.svg)
+
+CAPAS DOS PROJETOS (pasta projetos/)
+------------------------------------
+adriana.jpg, nossa-historia.jpg = telas reais dos sites no ar.
+your-best-barber.jpg, brasa-e-pao.jpg, studio-fit-bronze.jpg =
+capas estilizadas das demos fictícias (1200x750).
+Para trocar por foto/print real: substitua o arquivo mantendo
+o nome — cards da index e páginas dos projetos atualizam juntos.

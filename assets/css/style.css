@@ -466,3 +466,110 @@ section { padding: 72px 0; }
   .menu a { padding: 12px 0; border-bottom: 1px solid var(--grafite-claro); }
   .menu a:last-child { border-bottom: none; }
 }
+
+/* ---------- 16. NÚMEROS / CHIPS / CARD DO VICTOR ----------
+   Igual ao modelo aprovado: card escuro dividido com os
+   números, pílulas de serviços e card de apresentação. */
+.numeros-card {
+  background: var(--grafite);
+  border: 1px solid var(--borda);
+  border-radius: calc(var(--raio) + 8px);
+  overflow: hidden;
+  margin-top: 56px;
+}
+.numeros-item { padding: 36px 32px; }
+.numeros-item + .numeros-item { border-top: 1px solid var(--borda); }
+.numeros-item strong {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: clamp(2.2rem, 6vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+.numeros-item strong .verde { color: var(--lime); }
+.numeros-item span { color: var(--cinza-texto); font-size: 1.05rem; }
+@media (min-width: 768px) {
+  .numeros-card { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .numeros-item + .numeros-item { border-top: none; border-left: 1px solid var(--borda); }
+}
+
+/* Chips/pílulas de serviços (seção Sobre) */
+.chips { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.chips li {
+  border: 1px solid var(--borda);
+  background: var(--grafite);
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-weight: 600;
+}
+.chips .chip-icone { color: var(--lime); margin-right: 8px; font-family: monospace; }
+
+/* Card de apresentação do Victor (seção Sobre) */
+.victor-card {
+  background: var(--grafite);
+  border: 1px solid var(--borda);
+  border-radius: calc(var(--raio) + 8px);
+  padding: 40px 32px;
+}
+.victor-card .logo-simbolo { width: 84px; height: 84px; margin-bottom: 24px; }
+.victor-card h3 { font-family: var(--fonte-titulo); font-size: 1.9rem; font-weight: 800; }
+.victor-card .marca { color: var(--lime); font-weight: 700; font-size: 1.15rem; margin-bottom: 24px; }
+.victor-ficha div {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--borda);
+}
+.victor-ficha dt { font-weight: 700; }
+.victor-ficha dd { color: var(--cinza-texto); }
+.victor-ficha a:hover { color: var(--lime); }
+
+/* ---------- 17. CAPAS E SELOS DOS PROJETOS ----------
+   Capa = imagem em assets/img/projetos/*.jpg (1200x750).
+   Para trocar por foto real: substitua o arquivo mantendo
+   o nome, ou mude o src no HTML. O selo é o balão verde
+   lime sobre a imagem (NO AR / DEMO...). */
+.projeto-card { padding: 0; overflow: hidden; }
+.projeto-capa { position: relative; }
+.projeto-capa img { width: 100%; aspect-ratio: 1200 / 750; object-fit: cover; }
+.projeto-capa .projeto-selo {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 7px 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+}
+.projeto-corpo { padding: 28px 32px 32px; }
+.projeto-etiqueta {
+  display: block;
+  color: var(--lime);
+  font-family: monospace;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+.projeto-card h3 { font-size: 1.7rem; line-height: 1.2; }
+
+/* Capa grande no topo da página individual do projeto */
+.projeto-capa-grande {
+  position: relative;
+  border: 1px solid var(--borda);
+  border-radius: calc(var(--raio) + 8px);
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+.projeto-capa-grande img { width: 100%; aspect-ratio: 1200 / 750; object-fit: cover; }
+.projeto-capa-grande .projeto-selo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 800;
+  padding: 8px 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+}
