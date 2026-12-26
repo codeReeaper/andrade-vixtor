@@ -26,7 +26,9 @@ site/
 │   ├── js/
 │   │   └── main.js             ← menu mobile, animações de entrada, ano do rodapé
 │   └── img/
-│       └── README.txt          ← onde entram logo vetorizada e imagens
+│       ├── logo-simbolo.svg    ← logo oficial (também é o favicon)
+│       ├── logo-horizontal.svg ← assinatura pra artes
+│       └── README.txt          ← como a logo é usada/trocada
 └── README.md                   ← este arquivo
 ```
 
@@ -37,14 +39,19 @@ site/
 - **Preços:** seção `PLANOS` do `index.html`.
 - **Cores/fontes:** variáveis no topo do `assets/css/style.css` (`:root`).
   Mudou ali, muda no site inteiro.
-- **WhatsApp:** procure por `TROCAR PELO WHATSAPP` nos arquivos e
-  substitua `5521999999999` pelo número real (formato `55 + DDD + número`).
+- **WhatsApp:** os botões já apontam para o número oficial da
+  Andrade Vixtor (`wa.me/5521982008221`), com texto pré-preenchido
+  por página/plano. Pra trocar a mensagem, edite o `?text=` do link.
 - **Novo projeto:** copie um arquivo de `projetos/`, troque os textos,
   e adicione um card novo na seção `PROJETOS` do `index.html`
   (copie um card existente e ajuste o `href`).
-- **Logo vetorizada:** salve como `assets/img/logo.svg` e siga o passo a
-  passo em `assets/img/README.txt`. Enquanto isso, o símbolo `<AV>` é
-  SVG inline no cabeçalho/rodapé de cada página.
+- **Logo oficial:** é a da folha de identidade final (símbolo em
+  quadrado arredondado, `<` branco, A/V entrelaçado branco+lime,
+  `>` lime e cursor embaixo). Arquivos: `assets/img/logo-simbolo.svg`
+  (também favicon) e `assets/img/logo-horizontal.svg` (artes).
+  No cabeçalho/rodapé o mesmo desenho vai em SVG inline. Quando o
+  Victor vetorizar no Corel, é só substituir os arquivos mantendo
+  os nomes — passo a passo em `assets/img/README.txt`.
 
 ## Observação sobre as demos
 

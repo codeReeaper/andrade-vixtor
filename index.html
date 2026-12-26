@@ -14,11 +14,11 @@
 
      Estilos: assets/css/style.css
      Scripts: assets/js/main.js
-     Imagens: assets/img/ (a logo vetorizada entra aqui depois)
+     Imagens: assets/img/ (logo oficial em logo-simbolo.svg)
 
      PARA EDITAR: os textos estão direto no HTML, é só trocar.
-     Preços ficam na seção PLANOS. Links de contato estão
-     marcados com o comentário "TROCAR PELO WHATSAPP".
+     Preços ficam na seção PLANOS. Links de contato apontam
+     para o WhatsApp oficial da Andrade Vixtor.
      ============================================================ -->
 <html lang="pt-BR">
 <head>
@@ -26,24 +26,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Andrade Vixtor — Websites, produtos digitais e automação</title>
   <meta name="description" content="Victor Andrade cria sites, sistemas de agendamento e pedidos, produtos digitais e automação para pequenos negócios. Veja os projetos e peça o seu.">
-  <!-- Favicon: por enquanto um emoji via SVG inline.
-       Quando a logo estiver vetorizada, troque por:
-       <link rel="icon" href="assets/img/favicon.png"> -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23050505'/><text x='50' y='66' font-size='42' font-family='Arial' font-weight='bold' fill='%23C6FF00' text-anchor='middle'>AV</text></svg>">
+  <!-- Favicon: logo oficial (assets/img/logo-simbolo.svg) -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-simbolo.svg">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
   <!-- ================= 1. CABEÇALHO =================
-       Logo = símbolo <AV> em SVG inline + assinatura.
-       Quando vetorizar a logo no Corel, dá pra trocar o SVG
-       por <img src="assets/img/logo.svg" alt="Andrade Vixtor"> -->
+       Logo oficial = símbolo da folha de identidade em SVG
+       inline (mesmo desenho de assets/img/logo-simbolo.svg)
+       + assinatura ANDRADE / VIXTOR em texto. -->
   <header class="cabecalho">
     <div class="container">
       <a class="logo" href="index.html" aria-label="Andrade Vixtor — início">
-        <svg class="logo-simbolo" viewBox="0 0 100 100" role="img" aria-label="Símbolo Andrade Vixtor">
-          <rect x="4" y="4" width="92" height="92" rx="24" fill="none" stroke="#C6FF00" stroke-width="5"/>
-          <text x="50" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&lt;<tspan fill="#C6FF00">AV</tspan>&gt;</text>
+        <svg class="logo-simbolo" viewBox="0 0 240 240" role="img" aria-label="Símbolo Andrade Vixtor">
+          <!-- Logo oficial (mesmo desenho de assets/img/logo-simbolo.svg) -->
+          <defs><linearGradient id="borda-index-1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6FF00"/><stop offset="0.55" stop-color="#C6FF00"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+          <rect x="7" y="7" width="226" height="226" rx="54" fill="#050505" stroke="url(#borda-index-1)" stroke-width="7"/>
+          <polygon fill="#FFFFFF" points="80,84 44,120 80,156 80,136 62,120 80,104"/>
+          <polygon fill="#FFFFFF" points="86,56 114,56 146,174 130,188"/>
+          <polygon fill="#C6FF00" points="122,86 142,86 132,120"/>
+          <polygon fill="#C6FF00" points="158,56 188,56 148,164 134,150"/>
+          <polygon fill="#050505" points="128,150 142,140 134,188 122,188"/>
+          <polygon fill="#C6FF00" points="140,158 150,168 136,190 128,182"/>
+          <polygon fill="#C6FF00" points="172,94 206,126 172,158 172,138 188,126 172,114"/>
+          <polygon fill="#C6FF00" points="102,202 146,202 140,210 96,210"/>
         </svg>
         <span class="logo-texto">
           <span class="logo-andrade">ANDRADE</span>
@@ -79,9 +86,8 @@
           sem depender só do Instagram e do WhatsApp manual.
         </p>
         <div class="hero-botoes">
-          <!-- TROCAR PELO WHATSAPP: coloque seu número no formato
-               https://wa.me/55219XXXXXXXX?text=... -->
-          <a class="btn" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20site." target="_blank" rel="noopener">Pedir meu site</a>
+            <!-- WhatsApp oficial da Andrade Vixtor -->
+          <a class="btn" href="https://wa.me/5521982008221?text=Oi%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20site." target="_blank" rel="noopener">Pedir meu site</a>
           <a class="btn-secundario" href="#projetos">Ver projetos</a>
         </div>
 
@@ -265,8 +271,8 @@
               <li>Manutenção de R$ 99,90/mês por 12 meses</li>
               <li>Pequenas alterações inclusas</li>
             </ul>
-            <!-- TROCAR PELO WHATSAPP -->
-            <a class="btn" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Quero%20a%20landing%20page%20do%20lan%C3%A7amento." target="_blank" rel="noopener">Quero essa</a>
+            <!-- WhatsApp oficial da Andrade Vixtor -->
+            <a class="btn" href="https://wa.me/5521982008221?text=Oi%2C%20Victor!%20Quero%20a%20landing%20page%20do%20lan%C3%A7amento." target="_blank" rel="noopener">Quero essa</a>
           </article>
 
           <!-- Plano institucional -->
@@ -280,8 +286,8 @@
               <li>Botões de WhatsApp e Instagram</li>
               <li>Manutenção de R$ 99–149/mês</li>
             </ul>
-            <!-- TROCAR PELO WHATSAPP -->
-            <a class="btn-secundario" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Quero%20um%20site%20institucional." target="_blank" rel="noopener">Pedir orçamento</a>
+            <!-- WhatsApp oficial da Andrade Vixtor -->
+            <a class="btn-secundario" href="https://wa.me/5521982008221?text=Oi%2C%20Victor!%20Quero%20um%20site%20institucional." target="_blank" rel="noopener">Pedir orçamento</a>
           </article>
 
           <!-- Plano sistema -->
@@ -295,8 +301,8 @@
               <li>Cliente remarca/cancela sozinho</li>
               <li>Manutenção de R$ 199–349/mês</li>
             </ul>
-            <!-- TROCAR PELO WHATSAPP -->
-            <a class="btn-secundario" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Quero%20um%20site%20com%20agendamento%20ou%20pedidos." target="_blank" rel="noopener">Pedir orçamento</a>
+            <!-- WhatsApp oficial da Andrade Vixtor -->
+            <a class="btn-secundario" href="https://wa.me/5521982008221?text=Oi%2C%20Victor!%20Quero%20um%20site%20com%20agendamento%20ou%20pedidos." target="_blank" rel="noopener">Pedir orçamento</a>
           </article>
         </div>
 
@@ -317,8 +323,8 @@
           <h2>Bora tirar seu site <span class="destaque">do papel</span>?</h2>
           <p>Me chama no WhatsApp ou no Instagram, me conta o que seu negócio precisa e eu te mostro o caminho — sem compromisso.</p>
           <div class="contato-botoes">
-            <!-- TROCAR PELO WHATSAPP -->
-            <a class="btn" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <!-- WhatsApp oficial da Andrade Vixtor -->
+            <a class="btn" href="https://wa.me/5521982008221?text=Oi%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
             <a class="btn-secundario" href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">@andradevixtor_</a>
           </div>
         </div>
@@ -332,10 +338,19 @@
     <div class="container">
       <div>
         <a class="logo" href="index.html" aria-label="Andrade Vixtor — início">
-          <svg class="logo-simbolo" viewBox="0 0 100 100" role="img" aria-label="Símbolo Andrade Vixtor">
-            <rect x="4" y="4" width="92" height="92" rx="24" fill="none" stroke="#C6FF00" stroke-width="5"/>
-            <text x="50" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&lt;<tspan fill="#C6FF00">AV</tspan>&gt;</text>
-          </svg>
+          <svg class="logo-simbolo" viewBox="0 0 240 240" role="img" aria-label="Símbolo Andrade Vixtor">
+          <!-- Logo oficial (mesmo desenho de assets/img/logo-simbolo.svg) -->
+          <defs><linearGradient id="borda-index-2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6FF00"/><stop offset="0.55" stop-color="#C6FF00"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+          <rect x="7" y="7" width="226" height="226" rx="54" fill="#050505" stroke="url(#borda-index-2)" stroke-width="7"/>
+          <polygon fill="#FFFFFF" points="80,84 44,120 80,156 80,136 62,120 80,104"/>
+          <polygon fill="#FFFFFF" points="86,56 114,56 146,174 130,188"/>
+          <polygon fill="#C6FF00" points="122,86 142,86 132,120"/>
+          <polygon fill="#C6FF00" points="158,56 188,56 148,164 134,150"/>
+          <polygon fill="#050505" points="128,150 142,140 134,188 122,188"/>
+          <polygon fill="#C6FF00" points="140,158 150,168 136,190 128,182"/>
+          <polygon fill="#C6FF00" points="172,94 206,126 172,158 172,138 188,126 172,114"/>
+          <polygon fill="#C6FF00" points="102,202 146,202 140,210 96,210"/>
+        </svg>
           <span class="logo-texto">
             <span class="logo-andrade">ANDRADE</span>
             <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>

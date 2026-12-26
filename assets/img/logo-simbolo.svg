@@ -1,0 +1,54 @@
+<!-- ============================================================
+     ANDRADE VIXTOR — logo-simbolo.svg (logo oficial)
+     —
+     Recriação vetorial fiel da folha de identidade final
+     aprovada pelo Victor (conceito 02): quadrado arredondado
+     preto com borda lime/branca, "<" branco, A/V entrelaçado
+     (haste branca + V electric lime com fenda diagonal),
+     ">" lime e tracinho de cursor de terminal embaixo.
+
+     Cores oficiais: preto #050505, electric lime #C6FF00,
+     branco #FFFFFF.
+
+     Quando o Victor vetorizar a logo no CorelDRAW, basta
+     substituir ESTE arquivo mantendo o nome logo-simbolo.svg
+     (e, se quiser, o logo-horizontal.svg ao lado).
+     ============================================================ -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Símbolo Andrade Vixtor">
+  <defs>
+    <!-- Borda do quadrado: lime no topo/esquerda, branca embaixo/direita -->
+    <linearGradient id="borda" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C6FF00"/>
+      <stop offset="0.55" stop-color="#C6FF00"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Quadrado arredondado (emblema) -->
+  <rect x="7" y="7" width="226" height="226" rx="54" fill="#050505" stroke="url(#borda)" stroke-width="7"/>
+
+  <!-- "<" branco: chevron grosso à esquerda -->
+  <polygon fill="#FFFFFF" points="80,84 44,120 80,156 80,136 62,120 80,104"/>
+
+  <!-- Haste branca do A: larga, inclinada, descendo até a ponta central -->
+  <polygon fill="#FFFFFF" points="86,56 114,56 146,174 130,188"/>
+
+  <!-- Parte esquerda do V lime (triângulo menor atrás da haste branca) -->
+  <polygon fill="#C6FF00" points="122,86 142,86 132,120"/>
+
+  <!-- Haste direita do V lime: larga, descendo até a ponta central -->
+  <polygon fill="#C6FF00" points="158,56 188,56 148,164 134,150"/>
+
+  <!-- Fenda diagonal (corte preto) que separa o V na parte de baixo,
+       como na referência -->
+  <polygon fill="#050505" points="128,150 142,140 134,188 122,188"/>
+
+  <!-- Ponta inferior lime, abaixo da fenda -->
+  <polygon fill="#C6FF00" points="140,158 150,168 136,190 128,182"/>
+
+  <!-- ">" lime: chevron grosso à direita -->
+  <polygon fill="#C6FF00" points="172,94 206,126 172,158 172,138 188,126 172,114"/>
+
+  <!-- Tracinho lime embaixo: cursor de terminal -->
+  <polygon fill="#C6FF00" points="102,202 146,202 140,210 96,210"/>
+</svg>
