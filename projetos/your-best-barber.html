@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ANDRADE VIXTOR — projetos/your-best-barber.html
+     Página individual do projeto "Your Best Barber".
+     Estrutura: cabeçalho, resumo, ficha rápida, o que é,
+     funcionalidades, por que vende, CTA e navegação entre
+     projetos. Estilos em ../assets/css/style.css e script em
+     ../assets/js/main.js (note o "../" = voltar uma pasta).
+     ============================================================ -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Best Barber — Andrade Vixtor</title>
+  <meta name="description" content="Demonstração fictícia de agendamento online para barbearia, com painel do dono, remarcação e cancelamento pelo cliente.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23050505'/><text x='50' y='66' font-size='42' font-family='Arial' font-weight='bold' fill='%23C6FF00' text-anchor='middle'>AV</text></svg>">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho (igual ao da index, links com ../) -->
+  <header class="cabecalho">
+    <div class="container">
+      <a class="logo" href="../index.html" aria-label="Andrade Vixtor — início">
+        <svg class="logo-simbolo" viewBox="0 0 100 100" role="img" aria-label="Símbolo Andrade Vixtor">
+          <rect x="4" y="4" width="92" height="92" rx="24" fill="none" stroke="#C6FF00" stroke-width="5"/>
+          <text x="50" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&lt;<tspan fill="#C6FF00">AV</tspan>&gt;</text>
+        </svg>
+        <span class="logo-texto">
+          <span class="logo-andrade">ANDRADE</span>
+          <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>
+        </span>
+      </a>
+      <button class="menu-botao" id="menu-botao" aria-label="Abrir menu">☰</button>
+      <nav class="menu" id="menu">
+        <a href="../index.html#sobre">Sobre</a>
+        <a href="../index.html#servicos">Serviços</a>
+        <a href="../index.html#projetos">Projetos</a>
+        <a href="../index.html#planos">Planos</a>
+        <a href="../index.html#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Topo do projeto: selo, nome e resumo -->
+    <section class="projeto-hero">
+      <div class="container">
+        <a class="voltar" href="../index.html#projetos">← Voltar pros projetos</a>
+        <br>
+        <span class="projeto-selo demo">Demo fictícia</span>
+        <h1>Your Best Barber</h1>
+        <p class="resumo">Demonstração fictícia de agendamento online pra barbearia. O cliente marca sozinho; o dono acompanha a agenda num painel. Nenhum negócio real — é um modelo pra mostrar o sistema funcionando.</p>
+        
+        <!-- Ficha rápida -->
+        <dl class="ficha">
+          <div><dt>Tipo</dt><dd>Site com agendamento</dd></div>
+          <div><dt>Status</dt><dd>Demonstração fictícia</dd></div>
+          <div><dt>Serve pra</dt><dd>Barbearias e salões</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- O que é / o que faz -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <h2>O que é</h2>
+        <p>Uma barbearia fictícia com o fluxo completo: o cliente vê os serviços e preços, escolhe o barbeiro, o dia e <strong>um horário realmente livre</strong> — calculado a partir da agenda de verdade, sem risco de marcar dois no mesmo horário.</p>
+        <p>Do outro lado, o dono tem um painel com a agenda do dia e da semana, faturamento previsto e controle total dos horários.</p>
+      </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <h2>O que ele faz</h2>
+        <ul class="funcionalidades">
+          <li><strong>Agendamento em 4 passos</strong>Barbeiro, dia, horário livre e dados — rápido no celular.</li>
+          <li><strong>Remarcar e cancelar</strong>O cliente resolve sozinho, buscando pelo telefone.</li>
+          <li><strong>Painel do dono</strong>Agenda por dia e barbeiro, confirmações e faltas.</li>
+          <li><strong>Faturamento previsto</strong>Quanto o dia/semana deve render, calculado dos agendamentos.</li>
+          <li><strong>Bloqueio de horários</strong>Almoço, folga e imprevisto sem bagunçar a agenda.</li>
+          <li><strong>Serviços e preços editáveis</strong>O dono ajusta sem precisar de programador.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Argumento de venda -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <div class="destaque-caixa">
+          <h2>Por que isso vende</h2>
+          <p>Barbearia que depende de mensagem manual perde horário e cliente. Com agendamento online, <strong>a agenda se enche sozinha</strong>, o cliente não fica esperando resposta e o dono enxerga o faturamento antes do dia começar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chamada final -->
+    <section>
+      <div class="container">
+        <div class="contato revelar">
+          <h2>Quer um desses <span class="destaque">pro seu negócio</span>?</h2>
+          <p>Me chama e me conta o que você precisa. Eu adapto esse modelo pra sua realidade — com a sua marca, seus serviços e seus preços.</p>
+          <div class="contato-botoes">
+            <!-- TROCAR PELO WHATSAPP: número real no lugar de 5521999999999 -->
+            <a class="btn" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Vi%20a%20demo%20da%20barbearia%20e%20quero%20agendamento%20online%20no%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <a class="btn-secundario" href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">@andradevixtor_</a>
+          </div>
+        </div>
+
+        <!-- Navegação entre projetos -->
+        <nav class="projeto-nav">
+          <a href="nossa-historia.html">← Nossa História</a>
+          <a href="brasa-e-pao.html">Brasa &amp; Pão →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé (ano automático via main.js) -->
+  <footer class="rodape">
+    <div class="container">
+      <div>
+        <a class="logo" href="../index.html" aria-label="Andrade Vixtor — início">
+          <svg class="logo-simbolo" viewBox="0 0 100 100" role="img" aria-label="Símbolo Andrade Vixtor">
+            <rect x="4" y="4" width="92" height="92" rx="24" fill="none" stroke="#C6FF00" stroke-width="5"/>
+            <text x="50" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&lt;<tspan fill="#C6FF00">AV</tspan>&gt;</text>
+          </svg>
+          <span class="logo-texto">
+            <span class="logo-andrade">ANDRADE</span>
+            <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>
+          </span>
+        </a>
+        <p class="rodape-tagline">WEBSITES • DIGITAL PRODUCTS • AUTOMATION</p>
+      </div>
+      <nav class="rodape-links">
+        <a href="../index.html#sobre">Sobre</a>
+        <a href="../index.html#projetos">Projetos</a>
+        <a href="../index.html#planos">Planos</a>
+        <a href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="rodape-copy">© <span id="ano"></span> Andrade Vixtor — Victor Andrade. Feito à mão, sem template.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ANDRADE VIXTOR — projetos/nossa-historia.html
+     Página individual do projeto "Nossa História".
+     Estrutura: cabeçalho, resumo, ficha rápida, o que é,
+     funcionalidades, por que vende, CTA e navegação entre
+     projetos. Estilos em ../assets/css/style.css e script em
+     ../assets/js/main.js (note o "../" = voltar uma pasta).
+     ============================================================ -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nossa História — Andrade Vixtor</title>
+  <meta name="description" content="Produto digital de experiências românticas personalizadas: carta digital com envelope, música, fotos e linha do tempo do casal.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23050505'/><text x='50' y='66' font-size='42' font-family='Arial' font-weight='bold' fill='%23C6FF00' text-anchor='middle'>AV</text></svg>">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho (igual ao da index, links com ../) -->
+  <header class="cabecalho">
+    <div class="container">
+      <a class="logo" href="../index.html" aria-label="Andrade Vixtor — início">
+        <svg class="logo-simbolo" viewBox="0 0 100 100" role="img" aria-label="Símbolo Andrade Vixtor">
+          <rect x="4" y="4" width="92" height="92" rx="24" fill="none" stroke="#C6FF00" stroke-width="5"/>
+          <text x="50" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&lt;<tspan fill="#C6FF00">AV</tspan>&gt;</text>
+        </svg>
+        <span class="logo-texto">
+          <span class="logo-andrade">ANDRADE</span>
+          <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>
+        </span>
+      </a>
+      <button class="menu-botao" id="menu-botao" aria-label="Abrir menu">☰</button>
+      <nav class="menu" id="menu">
+        <a href="../index.html#sobre">Sobre</a>
+        <a href="../index.html#servicos">Serviços</a>
+        <a href="../index.html#projetos">Projetos</a>
+        <a href="../index.html#planos">Planos</a>
+        <a href="../index.html#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Topo do projeto: selo, nome e resumo -->
+    <section class="projeto-hero">
+      <div class="container">
+        <a class="voltar" href="../index.html#projetos">← Voltar pros projetos</a>
+        <br>
+        <span class="projeto-selo">Demo no ar</span>
+        <h1>Nossa História</h1>
+        <p class="resumo">Produto digital de experiências românticas: uma carta digital personalizada, com envelope que abre, música, fotos e a linha do tempo do casal.</p>
+        <a class="btn" href="https://nossa-historia-demo.netlify.app" target="_blank" rel="noopener">Ver a demo no ar ↗</a>
+        <!-- Ficha rápida -->
+        <dl class="ficha">
+          <div><dt>Tipo</dt><dd>Produto digital</dd></div>
+          <div><dt>Status</dt><dd>Demo publicada</dd></div>
+          <div><dt>Serve pra</dt><dd>Presentes personalizados e datas especiais</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- O que é / o que faz -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <h2>O que é</h2>
+        <p>Nasceu de uma carta real e virou produto: a pessoa presenteada recebe um link, <strong>abre um envelope digital</strong> e vai rolando pela história do casal — carta, música, fotos e momentos marcantes, até a mensagem final surpresa.</p>
+        <p>É o exemplo de que site não é só página de empresa: dá pra criar <strong>experiência</strong>, emoção e um produto que se vende sozinho pelo link.</p>
+      </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <h2>O que ele faz</h2>
+        <ul class="funcionalidades">
+          <li><strong>Envelope interativo</strong>A abertura cria expectativa antes da carta aparecer.</li>
+          <li><strong>Carta personalizada</strong>Texto feito pra ela (ele), com a história do casal.</li>
+          <li><strong>Música e fotos</strong>Trilha e imagens que fazem parte da história dos dois.</li>
+          <li><strong>Linha do tempo</strong>Os momentos marcantes organizados em sequência.</li>
+          <li><strong>Mensagem final surpresa</strong>O fechamento que faz ela (ele) chorar — no bom sentido.</li>
+          <li><strong>Link compartilhável</strong>Entrega por WhatsApp, abre em qualquer celular.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Argumento de venda -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <div class="destaque-caixa">
+          <h2>Por que isso vende</h2>
+          <p>Mostra que eu construo <strong>produto digital completo</strong>: ideia, experiência, página de venda e entrega. Se você tem uma ideia de produto ou presente digital, esse é o caminho pra tirar do papel.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chamada final -->
+    <section>
+      <div class="container">
+        <div class="contato revelar">
+          <h2>Quer um desses <span class="destaque">pro seu negócio</span>?</h2>
+          <p>Me chama e me conta o que você precisa. Eu adapto esse modelo pra sua realidade — com a sua marca, seus serviços e seus preços.</p>
+          <div class="contato-botoes">
+            <!-- TROCAR PELO WHATSAPP: número real no lugar de 5521999999999 -->
+            <a class="btn" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Vi%20o%20Nossa%20Hist%C3%B3ria%20e%20quero%20conversar%20sobre%20um%20produto%20digital." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <a class="btn-secundario" href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">@andradevixtor_</a>
+          </div>
+        </div>
+
+        <!-- Navegação entre projetos -->
+        <nav class="projeto-nav">
+          <a href="adriana-andrade-sampaio.html">← Adriana Andrade Sampaio</a>
+          <a href="your-best-barber.html">Your Best Barber →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé (ano automático via main.js) -->
+  <footer class="rodape">
+    <div class="container">
+      <div>
+        <a class="logo" href="../index.html" aria-label="Andrade Vixtor — início">
+          <svg class="logo-simbolo" viewBox="0 0 100 100" role="img" aria-label="Símbolo Andrade Vixtor">
+            <rect x="4" y="4" width="92" height="92" rx="24" fill="none" stroke="#C6FF00" stroke-width="5"/>
+            <text x="50" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&lt;<tspan fill="#C6FF00">AV</tspan>&gt;</text>
+          </svg>
+          <span class="logo-texto">
+            <span class="logo-andrade">ANDRADE</span>
+            <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>
+          </span>
+        </a>
+        <p class="rodape-tagline">WEBSITES • DIGITAL PRODUCTS • AUTOMATION</p>
+      </div>
+      <nav class="rodape-links">
+        <a href="../index.html#sobre">Sobre</a>
+        <a href="../index.html#projetos">Projetos</a>
+        <a href="../index.html#planos">Planos</a>
+        <a href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="rodape-copy">© <span id="ano"></span> Andrade Vixtor — Victor Andrade. Feito à mão, sem template.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

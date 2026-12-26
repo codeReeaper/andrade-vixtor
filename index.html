@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ANDRADE VIXTOR — index.html (página inicial)
+     ------------------------------------------------------------
+     Estrutura desta página:
+       1. Cabeçalho fixo (logo + menu)
+       2. Hero — apresentação principal
+       3. Sobre — quem é o Victor
+       4. Serviços — o que ele cria
+       5. Projetos — cards clicáveis (cada um abre projetos/*.html)
+       6. Planos — preços
+       7. Contato — chamada final
+       8. Rodapé
+
+     Estilos: assets/css/style.css
+     Scripts: assets/js/main.js
+     Imagens: assets/img/ (a logo vetorizada entra aqui depois)
+
+     PARA EDITAR: os textos estão direto no HTML, é só trocar.
+     Preços ficam na seção PLANOS. Links de contato estão
+     marcados com o comentário "TROCAR PELO WHATSAPP".
+     ============================================================ -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andrade Vixtor — Websites, produtos digitais e automação</title>
+  <meta name="description" content="Victor Andrade cria sites, sistemas de agendamento e pedidos, produtos digitais e automação para pequenos negócios. Veja os projetos e peça o seu.">
+  <!-- Favicon: por enquanto um emoji via SVG inline.
+       Quando a logo estiver vetorizada, troque por:
+       <link rel="icon" href="assets/img/favicon.png"> -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23050505'/><text x='50' y='66' font-size='42' font-family='Arial' font-weight='bold' fill='%23C6FF00' text-anchor='middle'>AV</text></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ================= 1. CABEÇALHO =================
+       Logo = símbolo <AV> em SVG inline + assinatura.
+       Quando vetorizar a logo no Corel, dá pra trocar o SVG
+       por <img src="assets/img/logo.svg" alt="Andrade Vixtor"> -->
+  <header class="cabecalho">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="Andrade Vixtor — início">
+        <svg class="logo-simbolo" viewBox="0 0 100 100" role="img" aria-label="Símbolo Andrade Vixtor">
+          <rect x="4" y="4" width="92" height="92" rx="24" fill="none" stroke="#C6FF00" stroke-width="5"/>
+          <text x="50" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&lt;<tspan fill="#C6FF00">AV</tspan>&gt;</text>
+        </svg>
+        <span class="logo-texto">
+          <span class="logo-andrade">ANDRADE</span>
+          <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>
+        </span>
+      </a>
+
+      <!-- Botão hambúrguer (só aparece no celular, via CSS) -->
+      <button class="menu-botao" id="menu-botao" aria-label="Abrir menu">☰</button>
+
+      <nav class="menu" id="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#planos">Planos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 2. HERO =================
+         Primeira coisa que o cliente lê. Direto ao ponto:
+         o que você faz + para quem + botão de contato. -->
+    <section class="hero">
+      <div class="container">
+        <span class="etiqueta">Websites • Digital Products • Automation</span>
+        <h1>Seu negócio com um site que <span class="destaque">trabalha por você</span>.</h1>
+        <p>
+          Sou o Victor Andrade, programador. Crio sites, sistemas de
+          agendamento e pedidos, produtos digitais e automações para
+          pequenos negócios que querem vender e atender melhor —
+          sem depender só do Instagram e do WhatsApp manual.
+        </p>
+        <div class="hero-botoes">
+          <!-- TROCAR PELO WHATSAPP: coloque seu número no formato
+               https://wa.me/55219XXXXXXXX?text=... -->
+          <a class="btn" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20site." target="_blank" rel="noopener">Pedir meu site</a>
+          <a class="btn-secundario" href="#projetos">Ver projetos</a>
+        </div>
+
+        <!-- Números rápidos de prova (ajuste conforme for fechando clientes) -->
+        <div class="hero-numeros">
+          <div><strong>5</strong><span>projetos no portfólio</span></div>
+          <div><strong>2</strong><span>no ar, funcionando</span></div>
+          <div><strong>100%</strong><span>responsivo, feito pro celular</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. SOBRE ================= -->
+    <section id="sobre" class="sobre">
+      <div class="container sobre-grid">
+        <div class="revelar">
+          <span class="etiqueta">Sobre</span>
+          <h2 class="secao-titulo">Quem <span class="destaque">constrói</span></h2>
+          <p>
+            Trabalho com programação e dados no dia a dia e construo
+            produtos digitais por conta própria. Na prática, isso quer
+            dizer: <strong>eu entendo de site bonito e de sistema que
+            funciona</strong> — agendamento, pedidos, painel pro dono
+            acompanhar tudo.
+          </p>
+          <p>
+            Também sou designer: se a sua marca ainda não tem logo ou
+            identidade, eu crio junto com o site, pra tudo nascer
+            combinando.
+          </p>
+          <p>
+            Atendimento direto comigo, sem agência no meio, sem
+            enrolação. Você fala o que precisa, eu mostro funcionando.
+          </p>
+        </div>
+        <div class="revelar">
+          <span class="etiqueta">Ferramentas</span>
+          <ul class="habilidades">
+            <li>HTML • CSS • JavaScript</li>
+            <li>Sites responsivos</li>
+            <li>Agendamento online</li>
+            <li>Pedidos online</li>
+            <li>Painel administrativo</li>
+            <li>Automação</li>
+            <li>Planilhas e dashboards</li>
+            <li>Logo e identidade visual</li>
+            <li>GitHub + Netlify</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. SERVIÇOS ================= -->
+    <section id="servicos">
+      <div class="container">
+        <span class="etiqueta">Serviços</span>
+        <h2 class="secao-titulo">O que eu <span class="destaque">crio</span></h2>
+        <p class="secao-sub">Do site simples de apresentação até o sistema completo com agendamento, pedidos e painel do dono.</p>
+
+        <div class="servicos-grid">
+          <article class="servico-card revelar">
+            <div class="servico-icone">🌐</div>
+            <h3>Site institucional</h3>
+            <p>Página profissional do seu negócio: quem você é, serviços, fotos e botão direto pro WhatsApp. Ideal pra profissional liberal e comércio local.</p>
+          </article>
+
+          <article class="servico-card revelar">
+            <div class="servico-icone">📅</div>
+            <h3>Site com agendamento</h3>
+            <p>O cliente escolhe serviço, dia e horário livre direto no site. Você acompanha tudo num painel: agenda do dia, confirmações e faturamento previsto.</p>
+          </article>
+
+          <article class="servico-card revelar">
+            <div class="servico-icone">🛵</div>
+            <h3>Site com pedidos</h3>
+            <p>Cardápio online com carrinho e pedido organizado chegando pra você, sem aquela bagunça de mensagem solta no WhatsApp.</p>
+          </article>
+
+          <article class="servico-card revelar">
+            <div class="servico-icone">⚙️</div>
+            <h3>Automação e dados</h3>
+            <p>Planilhas que se organizam sozinhas, dashboards e rotinas automáticas pra você parar de perder tempo com trabalho repetitivo.</p>
+          </article>
+
+          <article class="servico-card revelar">
+            <div class="servico-icone">🎨</div>
+            <h3>Logo e identidade</h3>
+            <p>Complemento pra quem está começando: logo e identidade visual combinando com o site, pra marca nascer profissional.</p>
+          </article>
+
+          <article class="servico-card revelar">
+            <div class="servico-icone">🛠️</div>
+            <h3>Manutenção mensal</h3>
+            <p>Site no ar, atualizado e com suporte no WhatsApp. Pequenas alterações de texto, foto e preço inclusas no plano.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. PROJETOS =================
+         Cada card é um link para a página do projeto em
+         projetos/. Para adicionar um projeto novo: copie um
+         card, troque textos e o href, e crie o arquivo novo
+         dentro de projetos/ a partir de um existente. -->
+    <section id="projetos">
+      <div class="container">
+        <span class="etiqueta">Portfólio</span>
+        <h2 class="secao-titulo">Projetos <span class="destaque">reais e demos</span></h2>
+        <p class="secao-sub">Clique num projeto pra ver o que ele é, o que faz e como funcionaria no seu negócio. Demos são demonstrações fictícias, feitas pra mostrar o sistema funcionando.</p>
+
+        <div class="projetos-grid">
+          <!-- Projeto 1: site no ar -->
+          <a class="projeto-card revelar" href="projetos/adriana-andrade-sampaio.html">
+            <span class="projeto-selo">No ar</span>
+            <h3>Adriana Andrade Sampaio</h3>
+            <p>Site institucional de uma psicanalista em Duque de Caxias: apresentação, especialidades e agendamento pelo WhatsApp.</p>
+            <ul class="projeto-tags"><li>Site institucional</li><li>WhatsApp</li><li>Responsivo</li></ul>
+            <span class="projeto-link">Ver o projeto →</span>
+          </a>
+
+          <!-- Projeto 2: produto digital -->
+          <a class="projeto-card revelar" href="projetos/nossa-historia.html">
+            <span class="projeto-selo">Demo no ar</span>
+            <h3>Nossa História</h3>
+            <p>Produto digital de experiências românticas: carta digital personalizada com envelope, música, fotos e linha do tempo do casal.</p>
+            <ul class="projeto-tags"><li>Produto digital</li><li>Experiência interativa</li></ul>
+            <span class="projeto-link">Ver o projeto →</span>
+          </a>
+
+          <!-- Projeto 3: demo de barbearia -->
+          <a class="projeto-card revelar" href="projetos/your-best-barber.html">
+            <span class="projeto-selo demo">Demo fictícia</span>
+            <h3>Your Best Barber</h3>
+            <p>Agendamento online pra barbearia: cliente marca, remarca e cancela sozinho; dono acompanha agenda e faturamento no painel.</p>
+            <ul class="projeto-tags"><li>Agendamento</li><li>Painel do dono</li></ul>
+            <span class="projeto-link">Ver o projeto →</span>
+          </a>
+
+          <!-- Projeto 4: demo de lanchonete -->
+          <a class="projeto-card revelar" href="projetos/brasa-e-pao.html">
+            <span class="projeto-selo demo">Demo fictícia</span>
+            <h3>Brasa &amp; Pão</h3>
+            <p>Lanchonete com cardápio online e pedidos organizados: o cliente monta o pedido e ele chega pronto pra cozinha.</p>
+            <ul class="projeto-tags"><li>Pedidos online</li><li>Cardápio digital</li></ul>
+            <span class="projeto-link">Ver o projeto →</span>
+          </a>
+
+          <!-- Projeto 5: demo de estúdio fitness/bronze
+               (nome fictício genérico — demonstração) -->
+          <a class="projeto-card revelar" href="projetos/studio-fit-bronze.html">
+            <span class="projeto-selo demo">Demo fictícia</span>
+            <h3>Studio Fit &amp; Bronze</h3>
+            <p>Captação e agendamento pra academia/estúdio de bronze: planos, horários e matrícula começando direto pelo site.</p>
+            <ul class="projeto-tags"><li>Captação</li><li>Agendamento</li></ul>
+            <span class="projeto-link">Ver o projeto →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. PLANOS =================
+         PARA EDITAR PREÇOS: troque os valores aqui embaixo.
+         A oferta de lançamento é o card com a classe "destaque". -->
+    <section id="planos">
+      <div class="container">
+        <span class="etiqueta">Planos</span>
+        <h2 class="secao-titulo">Preço <span class="destaque">fechado</span>, sem surpresa</h2>
+        <p class="secao-sub">Você sabe quanto custa antes de começar. Pagamento dividido: metade pra começar, metade na entrega.</p>
+
+        <div class="planos-grid">
+          <!-- Plano destaque: oferta de lançamento -->
+          <article class="plano-card destaque revelar">
+            <span class="plano-selo">Lançamento — 3 primeiras clientes</span>
+            <h3>Landing page</h3>
+            <p class="plano-desc">Página profissional de uma tela, pronta pra receber cliente pelo WhatsApp.</p>
+            <p class="plano-preco"><span class="verde">R$ 450</span> <small>criação</small></p>
+            <ul class="plano-lista">
+              <li>Página completa e responsiva</li>
+              <li>Botão direto pro seu WhatsApp</li>
+              <li>Domínio incluso no 1º ano</li>
+              <li>Manutenção de R$ 99,90/mês por 12 meses</li>
+              <li>Pequenas alterações inclusas</li>
+            </ul>
+            <!-- TROCAR PELO WHATSAPP -->
+            <a class="btn" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Quero%20a%20landing%20page%20do%20lan%C3%A7amento." target="_blank" rel="noopener">Quero essa</a>
+          </article>
+
+          <!-- Plano institucional -->
+          <article class="plano-card revelar">
+            <h3>Site institucional</h3>
+            <p class="plano-desc">Site completo do negócio, com seções, serviços e apresentação profissional.</p>
+            <p class="plano-preco">R$ 900–1.800</p>
+            <ul class="plano-lista">
+              <li>Várias seções ou páginas</li>
+              <li>Serviços, fotos e depoimentos</li>
+              <li>Botões de WhatsApp e Instagram</li>
+              <li>Manutenção de R$ 99–149/mês</li>
+            </ul>
+            <!-- TROCAR PELO WHATSAPP -->
+            <a class="btn-secundario" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Quero%20um%20site%20institucional." target="_blank" rel="noopener">Pedir orçamento</a>
+          </article>
+
+          <!-- Plano sistema -->
+          <article class="plano-card revelar">
+            <h3>Site com sistema</h3>
+            <p class="plano-desc">Agendamento ou pedidos online com painel pro dono acompanhar tudo.</p>
+            <p class="plano-preco">R$ 1.900–2.900</p>
+            <ul class="plano-lista">
+              <li>Agendamento ou pedidos online</li>
+              <li>Painel do dono (agenda/pedidos)</li>
+              <li>Cliente remarca/cancela sozinho</li>
+              <li>Manutenção de R$ 199–349/mês</li>
+            </ul>
+            <!-- TROCAR PELO WHATSAPP -->
+            <a class="btn-secundario" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Quero%20um%20site%20com%20agendamento%20ou%20pedidos." target="_blank" rel="noopener">Pedir orçamento</a>
+          </article>
+        </div>
+
+        <p class="plano-nota">
+          Precisa de logo e identidade visual junto? Dá pra incluir como
+          complemento — valor sob consulta, conforme o que a sua marca
+          precisa. Depois dos 12 meses da oferta de lançamento, a
+          manutenção segue em planos mensais, semestrais ou anuais com
+          desconto.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= 7. CONTATO ================= -->
+    <section id="contato">
+      <div class="container">
+        <div class="contato revelar">
+          <h2>Bora tirar seu site <span class="destaque">do papel</span>?</h2>
+          <p>Me chama no WhatsApp ou no Instagram, me conta o que seu negócio precisa e eu te mostro o caminho — sem compromisso.</p>
+          <div class="contato-botoes">
+            <!-- TROCAR PELO WHATSAPP -->
+            <a class="btn" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <a class="btn-secundario" href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">@andradevixtor_</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 8. RODAPÉ =================
+       O ano é preenchido automaticamente pelo main.js -->
+  <footer class="rodape">
+    <div class="container">
+      <div>
+        <a class="logo" href="index.html" aria-label="Andrade Vixtor — início">
+          <svg class="logo-simbolo" viewBox="0 0 100 100" role="img" aria-label="Símbolo Andrade Vixtor">
+            <rect x="4" y="4" width="92" height="92" rx="24" fill="none" stroke="#C6FF00" stroke-width="5"/>
+            <text x="50" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&lt;<tspan fill="#C6FF00">AV</tspan>&gt;</text>
+          </svg>
+          <span class="logo-texto">
+            <span class="logo-andrade">ANDRADE</span>
+            <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>
+          </span>
+        </a>
+        <p class="rodape-tagline">WEBSITES • DIGITAL PRODUCTS • AUTOMATION</p>
+      </div>
+      <nav class="rodape-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#planos">Planos</a>
+        <a href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="rodape-copy">© <span id="ano"></span> Andrade Vixtor — Victor Andrade. Feito à mão, sem template.</p>
+    </div>
+  </footer>
+
+  <!-- Script principal (menu mobile, animações, ano) -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

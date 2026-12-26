@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ANDRADE VIXTOR — projetos/adriana-andrade-sampaio.html
+     Página individual do projeto "Adriana Andrade Sampaio".
+     Estrutura: cabeçalho, resumo, ficha rápida, o que é,
+     funcionalidades, por que vende, CTA e navegação entre
+     projetos. Estilos em ../assets/css/style.css e script em
+     ../assets/js/main.js (note o "../" = voltar uma pasta).
+     ============================================================ -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adriana Andrade Sampaio — Andrade Vixtor</title>
+  <meta name="description" content="Site institucional de psicanalista em Duque de Caxias, criado pela Andrade Vixtor: apresentação, especialidades e agendamento pelo WhatsApp.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23050505'/><text x='50' y='66' font-size='42' font-family='Arial' font-weight='bold' fill='%23C6FF00' text-anchor='middle'>AV</text></svg>">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho (igual ao da index, links com ../) -->
+  <header class="cabecalho">
+    <div class="container">
+      <a class="logo" href="../index.html" aria-label="Andrade Vixtor — início">
+        <svg class="logo-simbolo" viewBox="0 0 100 100" role="img" aria-label="Símbolo Andrade Vixtor">
+          <rect x="4" y="4" width="92" height="92" rx="24" fill="none" stroke="#C6FF00" stroke-width="5"/>
+          <text x="50" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&lt;<tspan fill="#C6FF00">AV</tspan>&gt;</text>
+        </svg>
+        <span class="logo-texto">
+          <span class="logo-andrade">ANDRADE</span>
+          <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>
+        </span>
+      </a>
+      <button class="menu-botao" id="menu-botao" aria-label="Abrir menu">☰</button>
+      <nav class="menu" id="menu">
+        <a href="../index.html#sobre">Sobre</a>
+        <a href="../index.html#servicos">Serviços</a>
+        <a href="../index.html#projetos">Projetos</a>
+        <a href="../index.html#planos">Planos</a>
+        <a href="../index.html#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Topo do projeto: selo, nome e resumo -->
+    <section class="projeto-hero">
+      <div class="container">
+        <a class="voltar" href="../index.html#projetos">← Voltar pros projetos</a>
+        <br>
+        <span class="projeto-selo">No ar</span>
+        <h1>Adriana Andrade Sampaio</h1>
+        <p class="resumo">Site institucional de uma psicanalista em Duque de Caxias — RJ. Apresentação profissional, especialidades e caminho direto pro agendamento pelo WhatsApp.</p>
+        <a class="btn" href="https://adriana-andrade-sampaio.netlify.app" target="_blank" rel="noopener">Ver o site no ar ↗</a>
+        <!-- Ficha rápida -->
+        <dl class="ficha">
+          <div><dt>Tipo</dt><dd>Site institucional</dd></div>
+          <div><dt>Status</dt><dd>Publicado e funcionando</dd></div>
+          <div><dt>Serve pra</dt><dd>Profissionais liberais e consultórios</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- O que é / o que faz -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <h2>O que é</h2>
+        <p>Site de uma página, desenhado pra passar <strong>confiança em poucos segundos</strong>: quem é a profissional, com o que ela trabalha e como marcar uma conversa.</p>
+        <p>Quem chega pelo Instagram ou por indicação cai numa página limpa, lê o essencial e toca num botão pra falar no WhatsApp. Sem formulário complicado, sem caminho longo até o contato.</p>
+      </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <h2>O que ele faz</h2>
+        <ul class="funcionalidades">
+          <li><strong>Apresentação profissional</strong>Quem é, formação e abordagem, em linguagem simples.</li>
+          <li><strong>Especialidades</strong>Áreas de atendimento organizadas pra pessoa se reconhecer rápido.</li>
+          <li><strong>Botões de WhatsApp</strong>Agendamento direto, sem intermediário.</li>
+          <li><strong>Responsivo</strong>Feito pro celular, onde a maioria dos clientes chega.</li>
+          <li><strong>Identidade própria</strong>Visual desenhado pra combinar com a profissional, não template genérico.</li>
+          <li><strong>Publicado com domínio</strong>No ar e fácil de compartilhar em qualquer lugar.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Argumento de venda -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <div class="destaque-caixa">
+          <h2>Por que isso vende</h2>
+          <p>Profissional liberal vive de indicação e confiança. Um site próprio mostra seriedade, organiza as informações que hoje ficam perdidas em conversa de WhatsApp e <strong>transforma visita em agendamento</strong> com um toque.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chamada final -->
+    <section>
+      <div class="container">
+        <div class="contato revelar">
+          <h2>Quer um desses <span class="destaque">pro seu negócio</span>?</h2>
+          <p>Me chama e me conta o que você precisa. Eu adapto esse modelo pra sua realidade — com a sua marca, seus serviços e seus preços.</p>
+          <div class="contato-botoes">
+            <!-- TROCAR PELO WHATSAPP: número real no lugar de 5521999999999 -->
+            <a class="btn" href="https://wa.me/5521999999999?text=Oi%2C%20Victor!%20Vi%20o%20site%20da%20Adriana%20no%20seu%20portf%C3%B3lio%20e%20quero%20um%20parecido." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <a class="btn-secundario" href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">@andradevixtor_</a>
+          </div>
+        </div>
+
+        <!-- Navegação entre projetos -->
+        <nav class="projeto-nav">
+          <a href="studio-fit-bronze.html">← Studio Fit &amp; Bronze</a>
+          <a href="nossa-historia.html">Nossa História →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé (ano automático via main.js) -->
+  <footer class="rodape">
+    <div class="container">
+      <div>
+        <a class="logo" href="../index.html" aria-label="Andrade Vixtor — início">
+          <svg class="logo-simbolo" viewBox="0 0 100 100" role="img" aria-label="Símbolo Andrade Vixtor">
+            <rect x="4" y="4" width="92" height="92" rx="24" fill="none" stroke="#C6FF00" stroke-width="5"/>
+            <text x="50" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&lt;<tspan fill="#C6FF00">AV</tspan>&gt;</text>
+          </svg>
+          <span class="logo-texto">
+            <span class="logo-andrade">ANDRADE</span>
+            <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>
+          </span>
+        </a>
+        <p class="rodape-tagline">WEBSITES • DIGITAL PRODUCTS • AUTOMATION</p>
+      </div>
+      <nav class="rodape-links">
+        <a href="../index.html#sobre">Sobre</a>
+        <a href="../index.html#projetos">Projetos</a>
+        <a href="../index.html#planos">Planos</a>
+        <a href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="rodape-copy">© <span id="ano"></span> Andrade Vixtor — Victor Andrade. Feito à mão, sem template.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

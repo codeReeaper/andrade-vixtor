@@ -1,0 +1,468 @@
+/* ============================================================
+   ANDRADE VIXTOR — style.css
+   ------------------------------------------------------------
+   Este é o ÚNICO arquivo de estilos do site inteiro.
+   Todas as páginas (index.html e projetos/*.html) usam ele.
+
+   COMO EDITAR:
+   - Quer mudar uma cor? Troque nas variáveis em :root (logo abaixo)
+     e muda no site todo de uma vez.
+   - O arquivo está dividido em seções comentadas. Use Ctrl+F
+     pelo nome da seção (ex.: "PLANOS") para achar rápido.
+   - Mobile-first: primeiro os estilos do celular, depois os
+     ajustes para telas maiores no final (@media).
+   ============================================================ */
+
+/* ---------- 1. VARIÁVEIS (identidade visual) ----------
+   Paleta oficial da folha de identidade aprovada.
+   Se um dia a cor mudar, é só trocar aqui. */
+:root {
+  --preto: #050505;        /* fundo principal */
+  --grafite: #111111;      /* fundo dos cards / superfícies */
+  --grafite-claro: #1a1a1a;/* hover e bordas suaves */
+  --lime: #C6FF00;         /* electric lime — cor de destaque */
+  --branco: #FFFFFF;       /* texto principal */
+  --cinza-texto: #b8b8b8;  /* texto secundário */
+  --borda: #262626;        /* bordas dos cards */
+
+  --fonte-titulo: "Archivo", "Sora", "Space Grotesk", Arial, sans-serif;
+  --fonte-texto: "Inter", "DM Sans", Arial, sans-serif;
+
+  --raio: 16px;            /* arredondamento padrão dos cards */
+  --largura-max: 1120px;   /* largura máxima do conteúdo */
+}
+
+/* ---------- 2. RESET / BASE ----------
+   Zera margens padrão do navegador e define o básico. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; } /* rolagem suave ao clicar no menu */
+
+body {
+  background: var(--preto);
+  color: var(--branco);
+  font-family: var(--fonte-texto);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+/* Container central: limita a largura e dá respiro nas laterais */
+.container {
+  width: 100%;
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Espaçamento padrão de cada seção da página */
+section { padding: 72px 0; }
+
+/* Título de seção (ex.: "Projetos", "Planos") */
+.secao-titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.secao-titulo .destaque { color: var(--lime); }
+
+/* Subtítulo logo abaixo do título da seção */
+.secao-sub {
+  color: var(--cinza-texto);
+  max-width: 640px;
+  margin-bottom: 40px;
+}
+
+/* Etiqueta pequena acima dos títulos (ex.: "PORTFÓLIO") */
+.etiqueta {
+  display: inline-block;
+  color: var(--lime);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+/* ---------- 3. BOTÕES ----------
+   .btn = botão principal (verde). .btn-secundario = vazado. */
+.btn {
+  display: inline-block;
+  background: var(--lime);
+  color: var(--preto);
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 999px;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.btn:hover { transform: translateY(-2px); opacity: 0.92; }
+
+.btn-secundario {
+  display: inline-block;
+  border: 1px solid var(--borda);
+  color: var(--branco);
+  font-weight: 600;
+  padding: 14px 28px;
+  border-radius: 999px;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.btn-secundario:hover { border-color: var(--lime); color: var(--lime); }
+
+/* ---------- 4. CABEÇALHO (header fixo) ----------
+   Fica grudado no topo ao rolar. Contém logo + menu. */
+.cabecalho {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(5, 5, 5, 0.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--borda);
+}
+.cabecalho .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+/* Logo: símbolo <AV> (SVG inline no HTML) + assinatura */
+.logo { display: flex; align-items: center; gap: 12px; }
+.logo-simbolo { width: 42px; height: 42px; flex-shrink: 0; }
+.logo-texto { line-height: 1.05; }
+.logo-andrade { display: block; font-weight: 300; letter-spacing: 0.32em; font-size: 0.72rem; }
+.logo-vixtor { display: block; font-family: var(--fonte-titulo); font-weight: 800; letter-spacing: 0.08em; font-size: 1.15rem; }
+.logo-vixtor .v { color: var(--lime); } /* o "V" verde da marca */
+
+/* Menu de navegação (desktop) */
+.menu { display: flex; gap: 32px; }
+.menu a { color: var(--cinza-texto); font-weight: 500; transition: color 0.15s ease; }
+.menu a:hover { color: var(--lime); }
+
+/* Botão hambúrguer — só aparece no celular (ver @media no final) */
+.menu-botao {
+  display: none;
+  background: none;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  color: var(--branco);
+  font-size: 1.25rem;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+/* ---------- 5. HERO (primeira dobra da index) ---------- */
+.hero { padding: 96px 0 80px; }
+.hero h1 {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(2.4rem, 7vw, 4.2rem); /* cresce com a tela */
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  max-width: 820px;
+}
+.hero h1 .destaque { color: var(--lime); }
+.hero p {
+  color: var(--cinza-texto);
+  font-size: 1.15rem;
+  max-width: 620px;
+  margin: 24px 0 36px;
+}
+.hero-botoes { display: flex; gap: 16px; flex-wrap: wrap; }
+
+/* Linha de "provas rápidas" abaixo dos botões do hero */
+.hero-numeros {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid var(--borda);
+}
+.hero-numeros strong {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: 1.6rem;
+  color: var(--lime);
+}
+.hero-numeros span { color: var(--cinza-texto); font-size: 0.9rem; }
+
+/* ---------- 6. SOBRE ---------- */
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* celular: uma coluna */
+  gap: 40px;
+}
+.sobre p { color: var(--cinza-texto); margin-bottom: 16px; max-width: 640px; }
+.sobre p strong { color: var(--branco); }
+
+/* Lista de habilidades (chips) */
+.habilidades { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.habilidades li {
+  border: 1px solid var(--borda);
+  background: var(--grafite);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  color: var(--cinza-texto);
+}
+
+/* ---------- 7. SERVIÇOS (cards) ---------- */
+.servicos-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+.servico-card {
+  background: var(--grafite);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 32px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.servico-card:hover { border-color: var(--lime); transform: translateY(-4px); }
+.servico-icone { font-size: 1.8rem; margin-bottom: 16px; }
+.servico-card h3 { font-family: var(--fonte-titulo); font-size: 1.25rem; margin-bottom: 10px; }
+.servico-card p { color: var(--cinza-texto); }
+
+/* ---------- 8. PROJETOS (cards clicáveis da index) ----------
+   Cada card é um <a> para projetos/nome-do-projeto.html */
+.projetos-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+.projeto-card {
+  display: block;
+  background: var(--grafite);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 32px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.projeto-card:hover { border-color: var(--lime); transform: translateY(-4px); }
+
+/* Selo do tipo de projeto (ex.: "NO AR", "DEMO") */
+.projeto-selo {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--preto);
+  background: var(--lime);
+  border-radius: 999px;
+  padding: 4px 12px;
+  margin-bottom: 18px;
+}
+.projeto-selo.demo { background: transparent; color: var(--lime); border: 1px solid var(--lime); }
+
+.projeto-card h3 { font-family: var(--fonte-titulo); font-size: 1.45rem; margin-bottom: 10px; }
+.projeto-card p { color: var(--cinza-texto); margin-bottom: 20px; }
+.projeto-link { color: var(--lime); font-weight: 700; }
+
+/* Tags de tecnologia dentro do card */
+.projeto-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.projeto-tags li {
+  font-size: 0.8rem;
+  color: var(--cinza-texto);
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+
+/* ---------- 9. PLANOS / PREÇOS ---------- */
+.planos-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+.plano-card {
+  background: var(--grafite);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+}
+/* Card em destaque (oferta de lançamento) */
+.plano-card.destaque { border-color: var(--lime); position: relative; }
+.plano-selo {
+  position: absolute;
+  top: -14px;
+  left: 32px;
+  background: var(--lime);
+  color: var(--preto);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: 5px 14px;
+}
+.plano-card h3 { font-family: var(--fonte-titulo); font-size: 1.3rem; margin-bottom: 6px; }
+.plano-desc { color: var(--cinza-texto); margin-bottom: 24px; }
+.plano-preco { font-family: var(--fonte-titulo); font-size: 2.2rem; font-weight: 800; }
+.plano-preco small { font-size: 0.95rem; color: var(--cinza-texto); font-weight: 500; }
+.plano-preco .verde { color: var(--lime); }
+.plano-lista { margin: 24px 0 32px; flex: 1; }
+.plano-lista li { color: var(--cinza-texto); padding: 7px 0 7px 28px; position: relative; }
+.plano-lista li::before {
+  content: "✓";
+  color: var(--lime);
+  font-weight: 800;
+  position: absolute;
+  left: 0;
+}
+.plano-nota { color: var(--cinza-texto); font-size: 0.92rem; margin-top: 28px; max-width: 760px; }
+
+/* ---------- 10. CONTATO / CTA final ---------- */
+.contato {
+  background: var(--grafite);
+  border: 1px solid var(--borda);
+  border-radius: calc(var(--raio) + 8px);
+  padding: 56px 32px;
+  text-align: center;
+}
+.contato h2 { font-family: var(--fonte-titulo); font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 800; margin-bottom: 14px; }
+.contato h2 .destaque { color: var(--lime); }
+.contato p { color: var(--cinza-texto); max-width: 560px; margin: 0 auto 32px; }
+.contato-botoes { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+/* ---------- 11. RODAPÉ ---------- */
+.rodape { border-top: 1px solid var(--borda); padding: 48px 0 40px; }
+.rodape .container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.rodape-tagline { color: var(--cinza-texto); font-size: 0.82rem; letter-spacing: 0.22em; margin-top: 10px; }
+.rodape-links { display: flex; gap: 28px; flex-wrap: wrap; }
+.rodape-links a { color: var(--cinza-texto); }
+.rodape-links a:hover { color: var(--lime); }
+.rodape-copy { color: #666; font-size: 0.88rem; }
+
+/* ---------- 12. PÁGINA DE PROJETO (projetos/*.html) ---------- */
+
+/* Link "voltar para projetos" no topo da página do projeto */
+.voltar { color: var(--cinza-texto); font-weight: 600; display: inline-block; margin-bottom: 32px; }
+.voltar:hover { color: var(--lime); }
+
+.projeto-hero { padding: 56px 0 24px; }
+.projeto-hero h1 {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(2.1rem, 6vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 18px;
+}
+.projeto-hero .resumo { color: var(--cinza-texto); font-size: 1.15rem; max-width: 700px; margin-bottom: 28px; }
+
+/* Ficha rápida do projeto (tipo, status, tecnologias) */
+.ficha {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  background: var(--grafite);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 28px 32px;
+  margin: 40px 0;
+}
+.ficha dt { color: var(--lime); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 4px; }
+.ficha dd { color: var(--branco); }
+
+/* Blocos de texto da página do projeto */
+.projeto-bloco { padding: 40px 0; }
+.projeto-bloco h2 { font-family: var(--fonte-titulo); font-size: 1.7rem; font-weight: 800; margin-bottom: 16px; }
+.projeto-bloco p { color: var(--cinza-texto); max-width: 760px; margin-bottom: 16px; }
+.projeto-bloco p strong { color: var(--branco); }
+
+/* Lista de funcionalidades (duas colunas no desktop) */
+.funcionalidades { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 8px; }
+.funcionalidades li {
+  background: var(--grafite);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 18px 20px 18px 48px;
+  position: relative;
+  color: var(--cinza-texto);
+}
+.funcionalidades li::before {
+  content: "▸";
+  color: var(--lime);
+  font-weight: 800;
+  position: absolute;
+  left: 20px;
+}
+.funcionalidades li strong { color: var(--branco); display: block; margin-bottom: 2px; }
+
+/* Caixa de destaque: "por que isso vende / resultado" */
+.destaque-caixa {
+  border: 1px solid var(--lime);
+  border-radius: var(--raio);
+  padding: 32px;
+  background: rgba(198, 255, 0, 0.04);
+}
+.destaque-caixa h2 { color: var(--lime); }
+.destaque-caixa p { color: var(--branco); }
+
+/* Navegação entre projetos no fim da página */
+.projeto-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--borda);
+  padding: 40px 0 8px;
+}
+.projeto-nav a { color: var(--cinza-texto); font-weight: 600; }
+.projeto-nav a:hover { color: var(--lime); }
+
+/* ---------- 13. ANIMAÇÃO DE ENTRADA ----------
+   O JS adiciona a classe .visivel quando o elemento aparece
+   na tela. Sem JS, o conteúdo aparece normalmente (a classe
+   .animar só é aplicada pelo próprio JS). */
+.animar { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.animar.visivel { opacity: 1; transform: none; }
+
+/* ---------- 14. TELAS MAIORES (tablet/desktop) ----------
+   A partir de 768px o layout ganha colunas. */
+@media (min-width: 768px) {
+  section { padding: 96px 0; }
+  .servicos-grid { grid-template-columns: repeat(2, 1fr); }
+  .projetos-grid { grid-template-columns: repeat(2, 1fr); }
+  .planos-grid { grid-template-columns: repeat(3, 1fr); }
+  .sobre-grid { grid-template-columns: 1.4fr 1fr; align-items: start; }
+  .ficha { grid-template-columns: repeat(3, 1fr); }
+  .funcionalidades { grid-template-columns: repeat(2, 1fr); }
+  .rodape .container { flex-direction: row; justify-content: space-between; align-items: flex-start; }
+}
+
+/* ---------- 15. MENU MOBILE ----------
+   Abaixo de 768px o menu vira hambúrguer. O JS alterna a
+   classe .aberto no <nav class="menu">. */
+@media (max-width: 767px) {
+  .menu-botao { display: block; }
+  .menu {
+    display: none;               /* escondido até tocar no botão */
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--preto);
+    border-bottom: 1px solid var(--borda);
+    padding: 12px 20px 20px;
+  }
+  .menu.aberto { display: flex; }
+  .menu a { padding: 12px 0; border-bottom: 1px solid var(--grafite-claro); }
+  .menu a:last-child { border-bottom: none; }
+}
