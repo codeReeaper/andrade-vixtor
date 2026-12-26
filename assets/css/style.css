@@ -673,3 +673,48 @@ section { padding: 72px 0; }
   padding: 8px 20px;
   box-shadow: 0 6px 18px rgba(0,0,0,0.45);
 }
+
+/* ---------- 18. MICRO-INTERAÇÕES E MOVIMENTO ----------
+   Complemento das animações do main.js (GSAP). Aqui ficam só
+   os feedbacks rápidos de toque/hover/foco, que são CSS puro
+   (não precisam de biblioteca). Personalidade energetic e
+   precisa: resposta em ~150ms, sem bloquear clique. */
+
+/* Botões: afunda de leve ao tocar/clicar (feedback tátil) */
+.btn:active, .btn-secundario:active { transform: translateY(0) scale(0.98); }
+.btn-secundario { transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease; }
+.btn-secundario:hover { transform: translateY(-2px); }
+
+/* Foco visível pra quem navega por teclado (anel lime da marca) */
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Capa do projeto: zoom sutil da imagem no hover do card.
+   O card já tem overflow:hidden, então nada vaza nem empurra
+   o layout. Só transform = sem custo de recálculo. */
+.projeto-capa img { transition: transform 0.45s ease; }
+.projeto-card:hover .projeto-capa img { transform: scale(1.04); }
+
+/* Seta "Ver o projeto" anda um pouquinho no hover */
+.projeto-link { display: inline-block; transition: transform 0.2s ease; }
+.projeto-card:hover .projeto-link { transform: translateX(4px); }
+
+/* Chips de serviços: borda acende no hover */
+.chips li { transition: border-color 0.15s ease, transform 0.15s ease; }
+.chips li:hover { border-color: var(--lime); transform: translateY(-2px); }
+
+/* Quem pediu menos movimento no aparelho: sem transição,
+   sem zoom, sem rolagem suave. O main.js também não anima
+   (prefers-reduced-motion) e o conteúdo aparece direto. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .animar { opacity: 1; transform: none; }
+}
