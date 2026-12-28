@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     ANDRADE VIXTOR — projetos/consulta-cadastro.html
+     Página individual do case "Consulta de cadastro e localização".
+     Case genérico de sistema para empresas (sem dados reais).
+     Estrutura: cabeçalho, resumo, ficha rápida, o que é,
+     funcionalidades, por que vende, CTA e navegação entre
+     projetos. Estilos em ../assets/css/style.css e script em
+     ../assets/js/main.js (note o "../" = voltar uma pasta).
+     ============================================================ -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta de cadastro e localização — Andrade Vixtor</title>
+  <meta name="description" content="Sistema interno de consulta de cadastro e localização para empresas: busca rápida, endereço e mapa em segundos.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo-simbolo.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho (igual ao da index, links com ../) -->
+  <header class="cabecalho">
+    <div class="container">
+      <a class="logo" href="../index.html" aria-label="Andrade Vixtor — início">
+        <svg class="logo-simbolo" viewBox="0 0 240 240" role="img" aria-label="Símbolo Andrade Vixtor">
+          <!-- Logo oficial (mesmo desenho de assets/img/logo-simbolo.svg) -->
+          <defs><linearGradient id="borda-consulta-cadastro-1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6FF00"/><stop offset="0.55" stop-color="#C6FF00"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+          <rect x="7" y="7" width="226" height="226" rx="54" fill="#050505" stroke="url(#borda-consulta-cadastro-1)" stroke-width="7"/>
+          <polygon fill="#FFFFFF" points="80,84 44,120 80,156 80,136 62,120 80,104"/>
+          <polygon fill="#FFFFFF" points="86,56 114,56 146,174 130,188"/>
+          <polygon fill="#C6FF00" points="122,86 142,86 132,120"/>
+          <polygon fill="#C6FF00" points="158,56 188,56 148,164 134,150"/>
+          <polygon fill="#050505" points="128,150 142,140 134,188 122,188"/>
+          <polygon fill="#C6FF00" points="140,158 150,168 136,190 128,182"/>
+          <polygon fill="#C6FF00" points="172,94 206,126 172,158 172,138 188,126 172,114"/>
+          <polygon fill="#C6FF00" points="102,202 146,202 140,210 96,210"/>
+        </svg>
+        <span class="logo-texto">
+          <span class="logo-andrade">ANDRADE</span>
+          <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>
+        </span>
+      </a>
+      <button class="menu-botao" id="menu-botao" aria-label="Abrir menu">☰</button>
+      <!-- Menu igual ao modelo: 4 itens, voltando pra index -->
+      <nav class="menu" id="menu">
+        <a href="../index.html#inicio">Início</a>
+        <a href="../index.html#projetos" class="ativo">Projetos</a>
+        <a href="../index.html#servicos">Serviços</a>
+        <a href="../index.html#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <!-- Topo do case: selo, nome e resumo -->
+    <section class="projeto-hero">
+      <div class="container">
+        <a class="voltar" href="../index.html#projetos">← Voltar pros projetos</a>
+        <br>
+        <!-- Capa grande do case com selo.
+             Imagem: ../assets/img/projetos/consulta-cadastro.jpg -->
+        <div class="projeto-capa-grande revelar">
+          <img src="../assets/img/projetos/consulta-cadastro.jpg" alt="Capa do case Consulta de cadastro e localização">
+          <span class="projeto-selo">SISTEMA</span>
+        </div>
+        <span class="projeto-etiqueta">// sistema interno</span>
+        <h1>Consulta de cadastro e localização</h1>
+        <p class="resumo">Sistema interno que desenvolvi para operação de campo de uma grande instituição: a equipe consulta um cadastro e vê o endereço e a localização no mapa em segundos, sem abrir planilha.</p>
+
+        <!-- Ficha rápida -->
+        <dl class="ficha">
+          <div><dt>Tipo</dt><dd>Sistema interno</dd></div>
+          <div><dt>Status</dt><dd>Case de sistema</dd></div>
+          <div><dt>Serve pra</dt><dd>Empresas com equipe de campo</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- O que é -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <h2>O que é</h2>
+        <p>Em operação grande, achar um cadastro costuma significar abrir planilha pesada, filtrar, procurar endereço e ainda conferir onde fica. Esse sistema corta esse caminho: <strong>digita o código ou o nome e o resultado aparece na hora</strong>, com os dados do cadastro e a localização no mapa.</p>
+        <p>Foi pensado pra uso no celular, na rua, por quem está em campo — tela simples, resposta rápida e nenhum treinamento complicado.</p>
+      </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <h2>O que ele faz</h2>
+        <ul class="funcionalidades">
+          <li><strong>Busca em segundos</strong>Por código, nome ou endereço, com resultado imediato.</li>
+          <li><strong>Localização no mapa</strong>O ponto do cadastro direto no mapa, pronto pra traçar a rota.</li>
+          <li><strong>Base organizada</strong>Cadastro tratado e padronizado, sem duplicidade bagunçando a busca.</li>
+          <li><strong>Funciona no celular</strong>Interface leve, feita pra equipe de campo usar na rua.</li>
+          <li><strong>Menos erro de endereço</strong>Conferência visual no mapa antes de sair pro atendimento.</li>
+          <li><strong>Acesso controlado</strong>Sistema interno, só pra equipe autorizada da empresa.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Argumento de venda -->
+    <section class="projeto-bloco">
+      <div class="container revelar">
+        <div class="destaque-caixa">
+          <h2>Por que isso vende</h2>
+          <p>Equipe que perde tempo procurando informação custa caro todo dia. Com a consulta em segundos, <strong>o atendimento anda mais rápido e o erro de endereço cai</strong> — e a empresa para de depender de planilha solta circulando por aí.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chamada final -->
+    <section>
+      <div class="container">
+        <div class="contato revelar">
+          <h2>Sua empresa precisa de um <span class="destaque">sistema assim</span>?</h2>
+          <p>Me chama e me conta como a sua operação funciona hoje. Eu desenho a solução pro seu caso — do site que vende ao sistema que organiza a equipe.</p>
+          <div class="contato-botoes">
+            <!-- WhatsApp oficial da Andrade Vixtor -->
+            <a class="btn" href="https://wa.me/5521982008221?text=Oi%2C%20Victor%21%20Vi%20o%20case%20de%20consulta%20de%20cadastro%20e%20quero%20um%20sistema%20assim%20pra%20minha%20empresa." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <a class="btn-secundario" href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">@andradevixtor_</a>
+          </div>
+        </div>
+
+        <!-- Navegação entre projetos -->
+        <nav class="projeto-nav">
+          <a href="studio-fit-bronze.html">← Studio Fit &amp; Bronze</a>
+          <a href="otimizacao-rotas.html">Otimização de rotas →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé (ano automático via main.js) -->
+  <footer class="rodape">
+    <div class="container">
+      <div>
+        <a class="logo" href="../index.html" aria-label="Andrade Vixtor — início">
+          <svg class="logo-simbolo" viewBox="0 0 240 240" role="img" aria-label="Símbolo Andrade Vixtor">
+          <!-- Logo oficial (mesmo desenho de assets/img/logo-simbolo.svg) -->
+          <defs><linearGradient id="borda-consulta-cadastro-2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6FF00"/><stop offset="0.55" stop-color="#C6FF00"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+          <rect x="7" y="7" width="226" height="226" rx="54" fill="#050505" stroke="url(#borda-consulta-cadastro-2)" stroke-width="7"/>
+          <polygon fill="#FFFFFF" points="80,84 44,120 80,156 80,136 62,120 80,104"/>
+          <polygon fill="#FFFFFF" points="86,56 114,56 146,174 130,188"/>
+          <polygon fill="#C6FF00" points="122,86 142,86 132,120"/>
+          <polygon fill="#C6FF00" points="158,56 188,56 148,164 134,150"/>
+          <polygon fill="#050505" points="128,150 142,140 134,188 122,188"/>
+          <polygon fill="#C6FF00" points="140,158 150,168 136,190 128,182"/>
+          <polygon fill="#C6FF00" points="172,94 206,126 172,158 172,138 188,126 172,114"/>
+          <polygon fill="#C6FF00" points="102,202 146,202 140,210 96,210"/>
+        </svg>
+          <span class="logo-texto">
+            <span class="logo-andrade">ANDRADE</span>
+            <span class="logo-vixtor"><span class="v">V</span>IXTOR</span>
+          </span>
+        </a>
+        <p class="rodape-tagline">WEBSITES • DIGITAL PRODUCTS • AUTOMATION</p>
+      </div>
+      <nav class="rodape-links">
+        <a href="../index.html#sobre">Sobre</a>
+        <a href="../index.html#projetos">Projetos</a>
+        <a href="../index.html#planos">Planos</a>
+        <a href="https://www.instagram.com/andradevixtor_/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="rodape-copy">© <span id="ano"></span> Andrade Vixtor — Victor Andrade. Feito à mão, sem template.</p>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger vendorizados (../ = voltar uma pasta) -->
+  <script src="../assets/js/vendor/gsap.min.js"></script>
+  <script src="../assets/js/vendor/ScrollTrigger.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
