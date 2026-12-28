@@ -718,3 +718,22 @@ a:focus-visible, button:focus-visible {
   }
   .animar { opacity: 1; transform: none; }
 }
+
+/* ===== Card destaque: automação com IA ===== */
+.automacao-card {
+  margin-top: 28px;
+  display: grid;
+  gap: 24px;
+  padding: 32px;
+  border: 1px solid rgba(198, 255, 0, .45);
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(198,255,0,.10), rgba(198,255,0,.02) 55%, transparent);
+}
+.automacao-card h3 { font-size: 1.6rem; margin: 14px 0 10px; }
+.automacao-card p { opacity: .88; line-height: 1.6; }
+.automacao-card .plano-lista { margin-top: 16px; }
+.automacao-acao { display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+.automacao-acao p { font-weight: 600; }
+@media (min-width: 820px) {
+  .automacao-card { grid-template-columns: 2fr 1fr; align-items: center; }
+}
