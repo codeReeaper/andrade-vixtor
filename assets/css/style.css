@@ -539,7 +539,7 @@ section { padding: 72px 0; }
   .servicos-grid { grid-template-columns: repeat(2, 1fr); }
   .projetos-grid { grid-template-columns: repeat(2, 1fr); }
   .planos-grid { grid-template-columns: repeat(3, 1fr); }
-  .sobre-grid { grid-template-columns: 1.4fr 1fr; align-items: start; }
+  .sobre-grid { grid-template-columns: 1.1fr 1fr; align-items: start; }
   .ficha { grid-template-columns: repeat(3, 1fr); }
   .funcionalidades { grid-template-columns: repeat(2, 1fr); }
   .rodape .container { flex-direction: row; justify-content: space-between; align-items: flex-start; }
@@ -612,7 +612,18 @@ section { padding: 72px 0; }
   border-radius: calc(var(--raio) + 8px);
   padding: 40px 32px;
 }
-.victor-card .logo-simbolo { width: 84px; height: 84px; margin-bottom: 24px; }
+/* Foto do Victor trabalhando: ocupa a largura do card,
+   sangrando até as bordas (margens negativas = padding do card) */
+.victor-foto {
+  display: block;
+  width: calc(100% + 64px);
+  max-width: none;
+  height: 520px;
+  object-fit: cover;
+  object-position: center 45%;
+  margin: -40px -32px 28px;
+  border-radius: calc(var(--raio) + 8px) calc(var(--raio) + 8px) 0 0;
+}
 .victor-card h3 { font-family: var(--fonte-titulo); font-size: 1.9rem; font-weight: 800; }
 .victor-card .marca { color: var(--lime); font-weight: 700; font-size: 1.15rem; margin-bottom: 24px; }
 .victor-ficha div {
