@@ -28,6 +28,11 @@
   <meta name="description" content="Victor Andrade cria sites, sistemas de agendamento e pedidos, produtos digitais e automação para pequenos negócios. Veja os projetos e peça o seu.">
   <!-- Favicon: logo oficial (assets/img/logo-simbolo.svg) -->
   <link rel="icon" type="image/svg+xml" href="assets/img/logo-simbolo.svg">
+  <!-- PWA: permite instalar o site como app no celular
+       (manifest.json + sw.js na raiz) -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#050505">
+  <link rel="apple-touch-icon" href="assets/img/icone-180.png">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -519,5 +524,11 @@
   <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
   <!-- Script principal (menu mobile, animações, ano) -->
   <script src="assets/js/main.js"></script>
+  <!-- PWA: registra o service worker (instalável + offline) -->
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js");
+    }
+  </script>
 </body>
 </html>
